@@ -1,0 +1,29 @@
+table,th,td{
+                border: 1px solid black;
+                border-collapse: collapse;
+            }
+.product-2{
+    color :aqua;
+}
+#product-1-price{
+    font-size: 40;
+    color: rgb(231, 168, 86);
+}
+#smartphone-title{
+    border:1px solid black;
+    margin-top: 80px;
+    padding-bottom: 20px;
+}
+
+
+:root{
+    background-color: rgb(213, 179, 137);
+}
+#product-3{
+    background-color: rgb(220, 197, 122);
+    width: 500px;
+    height: 500px;
+}
+#p-3{
+    width:70%
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport">
+        <link rel="stylesheet" href="h1.css">
+        <style>
+            
+            h1{
+                font-size: 70px;
+            }
+            h2{
+                font-size :60px;
+                color: rgb(39, 130, 51);
+            }
+
+        </style>
+        <title>Product Catlog</title>
+    </head>
+    <body>
+        <h1>A new Store</h1>
+        <h2>Laptop</h2>
+        <h3 style="font-size :50px;">ASUS Zenbook A14</h3>
+        <img src="Assets/ASUS Zenbook A14" alt="Photo of ASUS Zenbook A14">
+        <p>ASUS Zenbook A14 is the lightest 14” Zenbook is a sub-1 kg Ultra-lightweight Copilot+ PC1.</p>
+        <p id="product-1-price"><strong>RM 4999.00</strong></p>
+        
+        <h3 class="product-2">Lenovo Legion 5</h3>
+        <img id="p-3"src="Assets/Lenovo Legion 5" alt="Photo of Lenovo Legion 5">
+        <p class="product-2">The Lenovo Legion 5 is a highly-regarded mid-range gaming laptop series known for its solid performance, efficient Legion Coldfront cooling, and balanced, understated design.</p>
+        <strong>RM 6499.00</strong>
+        <!--smartphone-->
+        <h2 id="smartphone-title">Smartphone</h2>
+        
+        <div id="product-3">
+        <h3>Huawei Mate 80 Pro</h3>
+         <img src="Assets/Huawei Mate 80 Pro" alt="Photo of Huawei Mate 80 Pro">
+         <p>The Huawei Mate 80 Pro is powered by a Kirin 9030 Pro (6 nm) (512GB / 1TB 16GB RAM) / Kirin 9030 (6 nm) (256GB / 512GB 12GB RAM) CPU processor with 16GB RAM, 512GB ROM. </p>
+        <strong> RM 3999.00</strong>
+        </div>
+         <h3>Vivo V70</h3>
+        <img src="Assets/Vivo V70" alt="Photo of Vivo V70"width="300">
+        <p>The latest vivo V70 price in Malaysia market starts from RM1999. </p>
+        <strong>RM 1999.00</strong>
+
+        <hr>
+        <h2>Product Comparison</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>ASUS Zenbook A14</th>
+                    <th>Lenovo Legion 5</th>
+                    <th>Huawei Mate 80 Pro</th>
+                    <th>Vivo V70</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Processor</td>
+                    <td>18-core Snapdragon® X2 Elite</td>
+                    <td>Intel Core i7-14700HX </td>
+                    <td>Kirin 9030</td>
+                    <td>Octa-core</td>
+                </tr>
+                <tr>
+                    <td>Storage</td>
+                    <td> 512GB SSD</td>
+                    <td> 1TB SSD</td>
+                    <td>512GB </td>
+                    <td>256GB </td>
+                    
+                </tr>
+                <tr>
+                    <td>Battery Life</td>
+                    <td>70 Wh</td>
+                    <td>80Wh</td>
+                    <td>5,750 mAh</td>
+                    <td>6500 mAh</td>
+                   
+                </tr>
+
+                <tr>
+                    <td>Weight</td>
+                    <td>980 g</td>
+                    <td>2.4kg</td>
+                    <td>219 g </td>
+                    <td>194 g </td>
+
+                </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td><strong>Price</strong></td>
+                        <td><strong> 4999.00</strong></td>
+                        <td><strong>RM 6499.00</strong></td>
+                        <td><strong> 3999.00</strong></td>
+                        <td><strong> 1999.00</strong></td>
+                    </tr>
+                </tfoot>  
+        </table>
+
+<hr>
+<h2>Order Form</h2>
+<form>
+    <label name="product">Select Product</label>
+    <br><br>
+    <select id="product"name="product">Choose a product~
+        
+    <option value="asus-zenbook-a14">ASUS Zenbook A14</option>
+    <option value="lenovo-legion-5">Lenovo Legion 5</option>
+    <option value="huawei-mate-80-pro">Huawei Mate 80 Pro</option>
+    <option value="vivo-v70">Vivo V70</option>
+    </select>
+
+    <br><br>
+<label name="quantity">Quantity</label>
+<br><br>
+<input type="number"id="quantity">
+<br><br>
+<!--This is for name-->
+<label for="name">Full Name:</label>
+<input type="text"id="name">
+
+<br><br>
+<!--this is for email address-->
+<label for ="email">Email address:</label>
+<input type="email"id="email address">
+<br><br>
+>
+<!--This is for submit button-->
+<input type="submit"value="Submit Order">
+
+</form>  
+    </body>
+</html>
